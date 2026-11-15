@@ -312,8 +312,8 @@
     "sha256": "d7f7e728ec1acb36e030b717a1641e24417e2c31943da985055efeab746f3bc3"
   },
   "src/captureids/models.py": {
-    "bytes": 7043,
-    "sha256": "a163a7c1a70cd2ab7455a27250c4791cd960d7998d71610fa8e9f3c52a57621d"
+    "bytes": 7040,
+    "sha256": "9af5fd1ece3b503c5f4e3fa355afd44393f33f7c793b79cdca455b2fa8c86e9a"
   },
   "src/captureids/pcap.py": {
     "bytes": 7319,

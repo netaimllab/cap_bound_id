@@ -122,7 +122,7 @@ def fit_model(frame, kind, seed=17, trees=200):
                 "fit_n_jobs": 4 if kind == "rf" else None,
                 "predict_n_jobs": 1 if kind == "rf" else None,
             }
-    raise ValueError("Logistic regression failed to converge even at the preregistered retry limit")
+    raise ValueError("Logistic regression failed to converge even at the predefined retry limit")
 
 
 def training_sample(frame, maximum=200000, seed=17):
