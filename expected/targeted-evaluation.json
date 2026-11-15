@@ -1,0 +1,592 @@
+{
+  "scope": "targeted follow-up; report separately from original main cohort",
+  "no_training_or_recalibration": true,
+  "models": {
+    "lr-17": {
+      "threshold": 0.7639483745994096,
+      "per_capture": {
+        "M44": {
+          "I_300s_p0": {
+            "W": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 1,
+              "fp": 0,
+              "tpr": 0.3333333333333333,
+              "fpr": 0.0
+            },
+            "treatment": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 1,
+              "fp": 0,
+              "tpr": 0.3333333333333333,
+              "fpr": 0.0
+            },
+            "delta_tpr": 0.0,
+            "delta_fpr": 0.0,
+            "new_miss_rate": 0.0,
+            "new_miss_given_W_detected": 0.0,
+            "new_false_alert_rate": 0.0,
+            "recovered_detection_rate": 0.0,
+            "flip_rate": 0.0,
+            "new_misses": 0,
+            "new_false_alerts": 0,
+            "groups": 204,
+            "alert_flips": 0,
+            "recovered_detections": 0,
+            "removed_false_alerts": 0
+          },
+          "C_300s_p0": {
+            "W": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 1,
+              "fp": 0,
+              "tpr": 0.3333333333333333,
+              "fpr": 0.0
+            },
+            "treatment": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 1,
+              "fp": 0,
+              "tpr": 0.3333333333333333,
+              "fpr": 0.0
+            },
+            "delta_tpr": 0.0,
+            "delta_fpr": 0.0,
+            "new_miss_rate": 0.0,
+            "new_miss_given_W_detected": 0.0,
+            "new_false_alert_rate": 0.0,
+            "recovered_detection_rate": 0.0,
+            "flip_rate": 0.0,
+            "new_misses": 0,
+            "new_false_alerts": 0,
+            "groups": 204,
+            "alert_flips": 0,
+            "recovered_detections": 0,
+            "removed_false_alerts": 0
+          }
+        },
+        "H5": {
+          "I_300s_p0": {
+            "W": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 24,
+              "tpr": null,
+              "fpr": 0.03208556149732621
+            },
+            "treatment": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 26,
+              "tpr": null,
+              "fpr": 0.034759358288770054
+            },
+            "delta_tpr": null,
+            "delta_fpr": 0.002673796791443847,
+            "new_miss_rate": null,
+            "new_miss_given_W_detected": null,
+            "new_false_alert_rate": 0.00267379679144385,
+            "recovered_detection_rate": null,
+            "flip_rate": 0.00267379679144385,
+            "new_misses": 0,
+            "new_false_alerts": 2,
+            "groups": 748,
+            "alert_flips": 2,
+            "recovered_detections": 0,
+            "removed_false_alerts": 0
+          },
+          "C_300s_p0": {
+            "W": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 24,
+              "tpr": null,
+              "fpr": 0.03208556149732621
+            },
+            "treatment": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 24,
+              "tpr": null,
+              "fpr": 0.03208556149732621
+            },
+            "delta_tpr": null,
+            "delta_fpr": 0.0,
+            "new_miss_rate": null,
+            "new_miss_given_W_detected": null,
+            "new_false_alert_rate": 0.0,
+            "recovered_detection_rate": null,
+            "flip_rate": 0.0,
+            "new_misses": 0,
+            "new_false_alerts": 0,
+            "groups": 748,
+            "alert_flips": 0,
+            "recovered_detections": 0,
+            "removed_false_alerts": 0
+          }
+        }
+      }
+    },
+    "rf-17": {
+      "threshold": 0.742875346234654,
+      "per_capture": {
+        "M44": {
+          "I_300s_p0": {
+            "W": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 1,
+              "fp": 0,
+              "tpr": 0.3333333333333333,
+              "fpr": 0.0
+            },
+            "treatment": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 0,
+              "fp": 0,
+              "tpr": 0.0,
+              "fpr": 0.0
+            },
+            "delta_tpr": -0.3333333333333333,
+            "delta_fpr": 0.0,
+            "new_miss_rate": 0.3333333333333333,
+            "new_miss_given_W_detected": 1.0,
+            "new_false_alert_rate": 0.0,
+            "recovered_detection_rate": 0.0,
+            "flip_rate": 0.004901960784313725,
+            "new_misses": 1,
+            "new_false_alerts": 0,
+            "groups": 204,
+            "alert_flips": 1,
+            "recovered_detections": 0,
+            "removed_false_alerts": 0
+          },
+          "C_300s_p0": {
+            "W": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 1,
+              "fp": 0,
+              "tpr": 0.3333333333333333,
+              "fpr": 0.0
+            },
+            "treatment": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 1,
+              "fp": 0,
+              "tpr": 0.3333333333333333,
+              "fpr": 0.0
+            },
+            "delta_tpr": 0.0,
+            "delta_fpr": 0.0,
+            "new_miss_rate": 0.0,
+            "new_miss_given_W_detected": 0.0,
+            "new_false_alert_rate": 0.0,
+            "recovered_detection_rate": 0.0,
+            "flip_rate": 0.0,
+            "new_misses": 0,
+            "new_false_alerts": 0,
+            "groups": 204,
+            "alert_flips": 0,
+            "recovered_detections": 0,
+            "removed_false_alerts": 0
+          }
+        },
+        "H5": {
+          "I_300s_p0": {
+            "W": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 10,
+              "tpr": null,
+              "fpr": 0.013368983957219251
+            },
+            "treatment": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 10,
+              "tpr": null,
+              "fpr": 0.013368983957219251
+            },
+            "delta_tpr": null,
+            "delta_fpr": 0.0,
+            "new_miss_rate": null,
+            "new_miss_given_W_detected": null,
+            "new_false_alert_rate": 0.00267379679144385,
+            "recovered_detection_rate": null,
+            "flip_rate": 0.0053475935828877,
+            "new_misses": 0,
+            "new_false_alerts": 2,
+            "groups": 748,
+            "alert_flips": 4,
+            "recovered_detections": 0,
+            "removed_false_alerts": 2
+          },
+          "C_300s_p0": {
+            "W": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 10,
+              "tpr": null,
+              "fpr": 0.013368983957219251
+            },
+            "treatment": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 10,
+              "tpr": null,
+              "fpr": 0.013368983957219251
+            },
+            "delta_tpr": null,
+            "delta_fpr": 0.0,
+            "new_miss_rate": null,
+            "new_miss_given_W_detected": null,
+            "new_false_alert_rate": 0.0,
+            "recovered_detection_rate": null,
+            "flip_rate": 0.0,
+            "new_misses": 0,
+            "new_false_alerts": 0,
+            "groups": 748,
+            "alert_flips": 0,
+            "recovered_detections": 0,
+            "removed_false_alerts": 0
+          }
+        }
+      }
+    },
+    "rf-29": {
+      "threshold": 0.7237117954043506,
+      "per_capture": {
+        "M44": {
+          "I_300s_p0": {
+            "W": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 1,
+              "fp": 1,
+              "tpr": 0.3333333333333333,
+              "fpr": 0.004975124378109453
+            },
+            "treatment": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 0,
+              "fp": 1,
+              "tpr": 0.0,
+              "fpr": 0.004975124378109453
+            },
+            "delta_tpr": -0.3333333333333333,
+            "delta_fpr": 0.0,
+            "new_miss_rate": 0.3333333333333333,
+            "new_miss_given_W_detected": 1.0,
+            "new_false_alert_rate": 0.0,
+            "recovered_detection_rate": 0.0,
+            "flip_rate": 0.004901960784313725,
+            "new_misses": 1,
+            "new_false_alerts": 0,
+            "groups": 204,
+            "alert_flips": 1,
+            "recovered_detections": 0,
+            "removed_false_alerts": 0
+          },
+          "C_300s_p0": {
+            "W": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 1,
+              "fp": 1,
+              "tpr": 0.3333333333333333,
+              "fpr": 0.004975124378109453
+            },
+            "treatment": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 1,
+              "fp": 1,
+              "tpr": 0.3333333333333333,
+              "fpr": 0.004975124378109453
+            },
+            "delta_tpr": 0.0,
+            "delta_fpr": 0.0,
+            "new_miss_rate": 0.0,
+            "new_miss_given_W_detected": 0.0,
+            "new_false_alert_rate": 0.0,
+            "recovered_detection_rate": 0.0,
+            "flip_rate": 0.0,
+            "new_misses": 0,
+            "new_false_alerts": 0,
+            "groups": 204,
+            "alert_flips": 0,
+            "recovered_detections": 0,
+            "removed_false_alerts": 0
+          }
+        },
+        "H5": {
+          "I_300s_p0": {
+            "W": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 12,
+              "tpr": null,
+              "fpr": 0.016042780748663103
+            },
+            "treatment": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 13,
+              "tpr": null,
+              "fpr": 0.017379679144385027
+            },
+            "delta_tpr": null,
+            "delta_fpr": 0.0013368983957219235,
+            "new_miss_rate": null,
+            "new_miss_given_W_detected": null,
+            "new_false_alert_rate": 0.00267379679144385,
+            "recovered_detection_rate": null,
+            "flip_rate": 0.004010695187165776,
+            "new_misses": 0,
+            "new_false_alerts": 2,
+            "groups": 748,
+            "alert_flips": 3,
+            "recovered_detections": 0,
+            "removed_false_alerts": 1
+          },
+          "C_300s_p0": {
+            "W": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 12,
+              "tpr": null,
+              "fpr": 0.016042780748663103
+            },
+            "treatment": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 12,
+              "tpr": null,
+              "fpr": 0.016042780748663103
+            },
+            "delta_tpr": null,
+            "delta_fpr": 0.0,
+            "new_miss_rate": null,
+            "new_miss_given_W_detected": null,
+            "new_false_alert_rate": 0.0,
+            "recovered_detection_rate": null,
+            "flip_rate": 0.0,
+            "new_misses": 0,
+            "new_false_alerts": 0,
+            "groups": 748,
+            "alert_flips": 0,
+            "recovered_detections": 0,
+            "removed_false_alerts": 0
+          }
+        }
+      }
+    },
+    "rf-43": {
+      "threshold": 0.7161878310837319,
+      "per_capture": {
+        "M44": {
+          "I_300s_p0": {
+            "W": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 0,
+              "fp": 1,
+              "tpr": 0.0,
+              "fpr": 0.004975124378109453
+            },
+            "treatment": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 0,
+              "fp": 1,
+              "tpr": 0.0,
+              "fpr": 0.004975124378109453
+            },
+            "delta_tpr": 0.0,
+            "delta_fpr": 0.0,
+            "new_miss_rate": 0.0,
+            "new_miss_given_W_detected": null,
+            "new_false_alert_rate": 0.0,
+            "recovered_detection_rate": 0.0,
+            "flip_rate": 0.0,
+            "new_misses": 0,
+            "new_false_alerts": 0,
+            "groups": 204,
+            "alert_flips": 0,
+            "recovered_detections": 0,
+            "removed_false_alerts": 0
+          },
+          "C_300s_p0": {
+            "W": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 0,
+              "fp": 1,
+              "tpr": 0.0,
+              "fpr": 0.004975124378109453
+            },
+            "treatment": {
+              "n_positive": 3,
+              "n_negative": 201,
+              "tp": 0,
+              "fp": 1,
+              "tpr": 0.0,
+              "fpr": 0.004975124378109453
+            },
+            "delta_tpr": 0.0,
+            "delta_fpr": 0.0,
+            "new_miss_rate": 0.0,
+            "new_miss_given_W_detected": null,
+            "new_false_alert_rate": 0.0,
+            "recovered_detection_rate": 0.0,
+            "flip_rate": 0.0,
+            "new_misses": 0,
+            "new_false_alerts": 0,
+            "groups": 204,
+            "alert_flips": 0,
+            "recovered_detections": 0,
+            "removed_false_alerts": 0
+          }
+        },
+        "H5": {
+          "I_300s_p0": {
+            "W": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 10,
+              "tpr": null,
+              "fpr": 0.013368983957219251
+            },
+            "treatment": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 10,
+              "tpr": null,
+              "fpr": 0.013368983957219251
+            },
+            "delta_tpr": null,
+            "delta_fpr": 0.0,
+            "new_miss_rate": null,
+            "new_miss_given_W_detected": null,
+            "new_false_alert_rate": 0.00267379679144385,
+            "recovered_detection_rate": null,
+            "flip_rate": 0.0053475935828877,
+            "new_misses": 0,
+            "new_false_alerts": 2,
+            "groups": 748,
+            "alert_flips": 4,
+            "recovered_detections": 0,
+            "removed_false_alerts": 2
+          },
+          "C_300s_p0": {
+            "W": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 10,
+              "tpr": null,
+              "fpr": 0.013368983957219251
+            },
+            "treatment": {
+              "n_positive": 0,
+              "n_negative": 748,
+              "tp": 0,
+              "fp": 10,
+              "tpr": null,
+              "fpr": 0.013368983957219251
+            },
+            "delta_tpr": null,
+            "delta_fpr": 0.0,
+            "new_miss_rate": null,
+            "new_miss_given_W_detected": null,
+            "new_false_alert_rate": 0.0,
+            "recovered_detection_rate": null,
+            "flip_rate": 0.0,
+            "new_misses": 0,
+            "new_false_alerts": 0,
+            "groups": 748,
+            "alert_flips": 0,
+            "recovered_detections": 0,
+            "removed_false_alerts": 0
+          }
+        }
+      }
+    }
+  },
+  "coverage": {
+    "utc": "2026-10-10T11:28:55.625833+00:00",
+    "captures": {
+      "M44": {
+        "all_groups": 216,
+        "eligible_groups": 204,
+        "known_group_fraction": 0.9444444444444444,
+        "eligible_labels": {
+          "0": 201,
+          "1": 3
+        },
+        "class_packet_retention": {
+          "0": {
+            "available": 843,
+            "retained": 773,
+            "fraction": 0.9169632265717675
+          },
+          "1": {
+            "available": 1308004,
+            "retained": 1305733,
+            "fraction": 0.9982637667774716
+          }
+        },
+        "zero_tolerance_changes": 0,
+        "broad_coverage_planning_gate": true,
+        "scope": "conditional pure known-label common cohort; selected recording"
+      },
+      "H5": {
+        "all_groups": 1146,
+        "eligible_groups": 748,
+        "known_group_fraction": 0.6527050610820244,
+        "eligible_labels": {
+          "0": 748
+        },
+        "class_packet_retention": {
+          "0": {
+            "available": 395408,
+            "retained": 393464,
+            "fraction": 0.9950835592603083
+          },
+          "1": {
+            "available": 0,
+            "retained": 0,
+            "fraction": null
+          }
+        },
+        "zero_tolerance_changes": 0,
+        "broad_coverage_planning_gate": false,
+        "scope": "conditional pure known-label common cohort; selected recording"
+      }
+    },
+    "decision": "Proceed only with the declared conditional cohort; no label/threshold change"
+  },
+  "uncertainty": "No population intervals: one new malware and one benign recording"
+}

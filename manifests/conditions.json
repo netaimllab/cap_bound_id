@@ -1,0 +1,36 @@
+[
+  {
+    "study": "original",
+    "arms": [
+      "W",
+      "I_300s_p0",
+      "C_300s_p0",
+      "I_300s_p0_5",
+      "C_300s_p0_5",
+      "I_1800s_p0",
+      "C_1800s_p0",
+      "I_1800s_p0_5",
+      "C_1800s_p0_5",
+      "I_3600s_p0",
+      "C_3600s_p0",
+      "I_3600s_p0_5",
+      "C_3600s_p0_5"
+    ],
+    "primary_comparison": "I_300s_p0",
+    "primary_model": "rf-17",
+    "primary_phase_first_cut_seconds": 300,
+    "group_construction": "all declared arms jointly, separately within each study"
+  },
+  {
+    "study": "targeted",
+    "arms": [
+      "W",
+      "I_300s_p0",
+      "C_300s_p0"
+    ],
+    "primary_comparison": "I_300s_p0",
+    "primary_model": "rf-17",
+    "primary_phase_first_cut_seconds": 300,
+    "group_construction": "all declared arms jointly, separately within each study"
+  }
+]

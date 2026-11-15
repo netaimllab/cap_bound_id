@@ -1,0 +1,18 @@
+[
+  {
+    "capture": "CTU-IoT-Malware-Capture-44-1-complete-prefix",
+    "split": "test",
+    "pcap": "data/raw/M44/capture.pcap",
+    "labels": "data/raw/M44/conn.log.labeled",
+    "pcap_sha256": "f97392b939b56e2fe5b34be39e33e2f669b2bf866a1cd65f9bf32d98e9e7102a",
+    "labels_sha256": "12cd99bcda78140dd5f31cf3d786642f150e42e0ebc3599190f35314e406f71f"
+  },
+  {
+    "capture": "CTU-Honeypot-Capture-5-1-complete-prefix",
+    "split": "test",
+    "pcap": "data/raw/H5/capture.pcap",
+    "labels": "data/raw/H5/conn.log.labeled",
+    "pcap_sha256": "f7867a836e416d6914aa56ddf6d75abe05453c7aa03851d108678e4c2688cca7",
+    "labels_sha256": "f36db06e7d6ba7364e932a5b003f75835e004b320d70019e8a2f0ba8685d9262"
+  }
+]

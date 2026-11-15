@@ -1,0 +1,366 @@
+{
+  "M8": {
+    "zeek": {
+      "verified_header_detailed-label": 1,
+      "rows": 10403,
+      "Benign": 2181,
+      "missing_duration_rows": 6185,
+      "normalized_label_0": 2181,
+      "missing_duration_singleton_rows": 6185,
+      "Malicious": 8222,
+      "normalized_label_1": 8222
+    },
+    "packets": {
+      "supported_packets": 16677,
+      "raw_packets": 23623,
+      "unsupported_ethertype_0806": 6946,
+      "supported_label_0": 4343,
+      "supported_label_1": 12334
+    },
+    "wire_bytes_by_supported_label": {
+      "0": 390894,
+      "1": 912716
+    },
+    "zero_tolerance_labels": {
+      "0": 4343,
+      "1": 12334
+    },
+    "interval_match_reasons": {
+      "0/accepted": 16677,
+      "1000/accepted": 16677
+    },
+    "singleton_multiplicity_conflicts": {},
+    "tolerance_ns": 1000,
+    "linktype": 1,
+    "labels_are_connection_inherited": true,
+    "connection_packet_count_audit": {
+      "0": {
+        "indexed_source_rows": 10403,
+        "rows_with_matched_count_different_from_source": 0,
+        "caution": "All compatible interval matches counted; overlaps/unsupported packets can explain disagreement."
+      },
+      "1000": {
+        "indexed_source_rows": 10403,
+        "rows_with_matched_count_different_from_source": 0,
+        "caution": "All compatible interval matches counted; overlaps/unsupported packets can explain disagreement."
+      }
+    }
+  },
+  "M3": {
+    "zeek": {
+      "verified_header_detailed-label": 1,
+      "rows": 156103,
+      "Malicious": 151567,
+      "missing_duration_rows": 72967,
+      "normalized_label_1": 151567,
+      "missing_duration_singleton_rows": 72967,
+      "Benign": 4536,
+      "normalized_label_0": 3329,
+      "unsupported_protocol": 1207
+    },
+    "packets": {
+      "supported_packets": 489567,
+      "raw_packets": 496959,
+      "unsupported_ethertype_0806": 5658,
+      "unsupported_transport_or_ipv6_extension": 1734,
+      "supported_label_-1": 6540,
+      "supported_label_0": 12647,
+      "supported_label_1": 470380
+    },
+    "wire_bytes_by_supported_label": {
+      "-1": 425502,
+      "0": 1357862,
+      "1": 47735278
+    },
+    "zero_tolerance_labels": {
+      "-1": 6660,
+      "0": 12647,
+      "1": 470260
+    },
+    "interval_match_reasons": {
+      "0/accepted": 482907,
+      "0/unmatched_interval": 6660,
+      "1000/accepted": 483027,
+      "1000/unmatched_interval": 6540
+    },
+    "singleton_multiplicity_conflicts": {},
+    "tolerance_ns": 1000,
+    "linktype": 1,
+    "labels_are_connection_inherited": true,
+    "connection_packet_count_audit": {
+      "0": {
+        "indexed_source_rows": 154896,
+        "rows_with_matched_count_different_from_source": 5943,
+        "caution": "All compatible interval matches counted; overlaps/unsupported packets can explain disagreement."
+      },
+      "1000": {
+        "indexed_source_rows": 154896,
+        "rows_with_matched_count_different_from_source": 5943,
+        "caution": "All compatible interval matches counted; overlaps/unsupported packets can explain disagreement."
+      }
+    }
+  },
+  "H4": {
+    "zeek": {
+      "verified_header_detailed-label": 1,
+      "rows": 452,
+      "benign": 452,
+      "missing_duration_rows": 1,
+      "normalized_label_0": 452,
+      "missing_duration_singleton_rows": 1
+    },
+    "packets": {
+      "supported_packets": 16921,
+      "raw_packets": 21664,
+      "unsupported_ethertype_0806": 4743,
+      "supported_label_-1": 142,
+      "supported_label_0": 16779
+    },
+    "wire_bytes_by_supported_label": {
+      "-1": 8520,
+      "0": 3954744
+    },
+    "zero_tolerance_labels": {
+      "-1": 142,
+      "0": 16779
+    },
+    "interval_match_reasons": {
+      "0/accepted": 16779,
+      "0/unmatched_interval": 142,
+      "1000/accepted": 16779,
+      "1000/unmatched_interval": 142
+    },
+    "singleton_multiplicity_conflicts": {},
+    "tolerance_ns": 1000,
+    "linktype": 1,
+    "labels_are_connection_inherited": true,
+    "connection_packet_count_audit": {
+      "0": {
+        "indexed_source_rows": 452,
+        "rows_with_matched_count_different_from_source": 135,
+        "caution": "All compatible interval matches counted; overlaps/unsupported packets can explain disagreement."
+      },
+      "1000": {
+        "indexed_source_rows": 452,
+        "rows_with_matched_count_different_from_source": 135,
+        "caution": "All compatible interval matches counted; overlaps/unsupported packets can explain disagreement."
+      }
+    }
+  },
+  "M20": {
+    "zeek": {
+      "verified_header_detailed-label": 1,
+      "rows": 3209,
+      "Benign": 3193,
+      "missing_duration_rows": 885,
+      "normalized_label_0": 3193,
+      "missing_duration_singleton_rows": 885,
+      "Malicious": 16,
+      "normalized_label_1": 16
+    },
+    "packets": {
+      "supported_packets": 41207,
+      "raw_packets": 50156,
+      "unsupported_ethertype_0806": 8949,
+      "supported_label_-1": 1,
+      "supported_label_0": 5999,
+      "supported_label_1": 35207
+    },
+    "wire_bytes_by_supported_label": {
+      "-1": 60,
+      "0": 536227,
+      "1": 2181654
+    },
+    "zero_tolerance_labels": {
+      "-1": 1,
+      "0": 5999,
+      "1": 35207
+    },
+    "interval_match_reasons": {
+      "0/accepted": 41206,
+      "0/unmatched_interval": 1,
+      "1000/accepted": 41206,
+      "1000/unmatched_interval": 1
+    },
+    "singleton_multiplicity_conflicts": {},
+    "tolerance_ns": 1000,
+    "linktype": 1,
+    "labels_are_connection_inherited": true,
+    "connection_packet_count_audit": {
+      "0": {
+        "indexed_source_rows": 3209,
+        "rows_with_matched_count_different_from_source": 2,
+        "caution": "All compatible interval matches counted; overlaps/unsupported packets can explain disagreement."
+      },
+      "1000": {
+        "indexed_source_rows": 3209,
+        "rows_with_matched_count_different_from_source": 2,
+        "caution": "All compatible interval matches counted; overlaps/unsupported packets can explain disagreement."
+      }
+    }
+  },
+  "M21": {
+    "zeek": {
+      "verified_header_detailed-label": 1,
+      "rows": 3286,
+      "Benign": 3272,
+      "missing_duration_rows": 1161,
+      "normalized_label_0": 3271,
+      "missing_duration_singleton_rows": 1161,
+      "Malicious": 14,
+      "normalized_label_1": 14,
+      "unsupported_protocol": 1
+    },
+    "packets": {
+      "supported_packets": 41063,
+      "raw_packets": 50277,
+      "unsupported_ethertype_0806": 9146,
+      "unsupported_transport_or_ipv6_extension": 68,
+      "supported_label_-1": 1,
+      "supported_label_0": 5887,
+      "supported_label_1": 35175
+    },
+    "wire_bytes_by_supported_label": {
+      "-1": 60,
+      "0": 516289,
+      "1": 2187808
+    },
+    "zero_tolerance_labels": {
+      "-1": 1,
+      "0": 5887,
+      "1": 35175
+    },
+    "interval_match_reasons": {
+      "0/accepted": 41062,
+      "0/unmatched_interval": 1,
+      "1000/accepted": 41062,
+      "1000/unmatched_interval": 1
+    },
+    "singleton_multiplicity_conflicts": {},
+    "tolerance_ns": 1000,
+    "linktype": 1,
+    "labels_are_connection_inherited": true,
+    "connection_packet_count_audit": {
+      "0": {
+        "indexed_source_rows": 3285,
+        "rows_with_matched_count_different_from_source": 2,
+        "caution": "All compatible interval matches counted; overlaps/unsupported packets can explain disagreement."
+      },
+      "1000": {
+        "indexed_source_rows": 3285,
+        "rows_with_matched_count_different_from_source": 2,
+        "caution": "All compatible interval matches counted; overlaps/unsupported packets can explain disagreement."
+      }
+    }
+  },
+  "M34": {
+    "zeek": {
+      "verified_header_det_label": 1,
+      "rows": 23145,
+      "Benign": 1923,
+      "missing_duration_rows": 17824,
+      "normalized_label_0": 1923,
+      "missing_duration_singleton_rows": 3564,
+      "Malicious": 21222,
+      "normalized_label_1": 6962,
+      "unknown_missing_duration": 14260
+    },
+    "packets": {
+      "supported_packets": 170980,
+      "raw_packets": 233865,
+      "unsupported_ethertype_0806": 5396,
+      "ipv4_fragment": 57489,
+      "supported_label_-1": 28446,
+      "supported_label_0": 27109,
+      "supported_label_1": 115425
+    },
+    "wire_bytes_by_supported_label": {
+      "-1": 30649602,
+      "0": 3120244,
+      "1": 7882932
+    },
+    "zero_tolerance_labels": {
+      "-1": 28446,
+      "0": 27109,
+      "1": 115425
+    },
+    "interval_match_reasons": {
+      "0/accepted": 142534,
+      "0/unmatched_interval": 15,
+      "0/unresolved_duration_tuple": 28431,
+      "1000/accepted": 142534,
+      "1000/unmatched_interval": 15,
+      "1000/unresolved_duration_tuple": 28431
+    },
+    "singleton_multiplicity_conflicts": {},
+    "tolerance_ns": 1000,
+    "linktype": 1,
+    "labels_are_connection_inherited": true,
+    "connection_packet_count_audit": {
+      "0": {
+        "indexed_source_rows": 8885,
+        "rows_with_matched_count_different_from_source": 10,
+        "caution": "All compatible interval matches counted; overlaps/unsupported packets can explain disagreement."
+      },
+      "1000": {
+        "indexed_source_rows": 8885,
+        "rows_with_matched_count_different_from_source": 10,
+        "caution": "All compatible interval matches counted; overlaps/unsupported packets can explain disagreement."
+      }
+    }
+  },
+  "M1": {
+    "zeek": {
+      "verified_header_detailed-label": 1,
+      "rows": 1008748,
+      "Malicious": 539473,
+      "missing_duration_rows": 780493,
+      "normalized_label_1": 539473,
+      "missing_duration_singleton_rows": 780493,
+      "Benign": 469275,
+      "normalized_label_0": 451854,
+      "unsupported_protocol": 17421
+    },
+    "packets": {
+      "supported_packets": 1631851,
+      "raw_packets": 1686291,
+      "unsupported_ethertype_0806": 33249,
+      "unsupported_transport_or_ipv6_extension": 21191,
+      "supported_label_-1": 7390,
+      "supported_label_0": 489223,
+      "supported_label_1": 1135238
+    },
+    "wire_bytes_by_supported_label": {
+      "-1": 476007,
+      "0": 30844138,
+      "1": 83840376
+    },
+    "zero_tolerance_labels": {
+      "-1": 7390,
+      "0": 489223,
+      "1": 1135238
+    },
+    "interval_match_reasons": {
+      "0/accepted": 1624461,
+      "0/unmatched_interval": 7390,
+      "1000/accepted": 1624461,
+      "1000/unmatched_interval": 7390
+    },
+    "singleton_multiplicity_conflicts": {},
+    "tolerance_ns": 1000,
+    "linktype": 1,
+    "labels_are_connection_inherited": true,
+    "connection_packet_count_audit": {
+      "0": {
+        "indexed_source_rows": 991327,
+        "rows_with_matched_count_different_from_source": 6929,
+        "caution": "All compatible interval matches counted; overlaps/unsupported packets can explain disagreement."
+      },
+      "1000": {
+        "indexed_source_rows": 991327,
+        "rows_with_matched_count_different_from_source": 6929,
+        "caution": "All compatible interval matches counted; overlaps/unsupported packets can explain disagreement."
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "protocol_version": 2,
+  "root": "..",
+  "scope": "main_protocol",
+  "output": "runs/original",
+  "manifest": "manifests/original-inputs.json",
+  "seed": 20261010,
+  "boundary_seconds": [
+    300,
+    1800,
+    3600
+  ],
+  "phases": [
+    0,
+    0.5
+  ],
+  "max_shards": 2000,
+  "max_input_bytes": 1000000000,
+  "label_tolerance_ns": 1000,
+  "max_train_flows": 200000,
+  "fpr_target": 0.01,
+  "rf_trees": 200,
+  "rf_seeds": [
+    17,
+    29,
+    43
+  ],
+  "bootstrap_repetitions": 2000
+}

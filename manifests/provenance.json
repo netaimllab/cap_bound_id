@@ -1,0 +1,22 @@
+{
+  "original_environment": {
+    "python": "3.12.3",
+    "os": "Linux",
+    "machine": "x86_64",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.6.1",
+      "nfstream": "6.6.0",
+      "pyarrow": "19.0.1"
+    }
+  },
+  "original_source_sha256": "8789a4b2bb829b1dc0851dcc585f9f6fda0a189e3288bdb8fcc344171e779036",
+  "original_decisions_sha256": {
+    "rf-17": "a152d93484d88e97f99c8ec63d22a282b87b9bc547775490a3154bcd5fd8c2da",
+    "rf-29": "929325d1c68b832cbc23839bb08f7d8f7367c557fb09e5a889f72f5e0f095828",
+    "rf-43": "b237b7ac647ac5cb9f54b2ab9d77d27f63482b2b4a5d0153674d57ae68c0140f"
+  },
+  "corrected_logistic_decisions_sha256": "eaed57cc964b285b1c4b751adda5a521d5f64d938962469b16d8c11ae4ba21b1",
+  "scope": "Saved measurements; source code is adapted only for portable execution and analysis replay."
+}

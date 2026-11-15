@@ -1,0 +1,121 @@
+{
+  "M44": {
+    "groups": 216,
+    "aligned_groups": 216,
+    "known_aligned_groups": 204,
+    "unknown_or_conflicting_groups": 12,
+    "extra_packets_outside_W": {
+      "W": 0,
+      "I_300s_p0": 0,
+      "C_300s_p0": 0
+    },
+    "controls": {
+      "C_300s_p0": {
+        "pass": true,
+        "matched_flows": 219,
+        "error_counts": {},
+        "float_rtol": 1e-06,
+        "float_atol": 1e-09,
+        "scope": "fully attributed ordinary TCP/UDP native flows",
+        "unverifiable_native_flows_W": 0,
+        "unverifiable_native_flows_C": 0,
+        "all_native_flows_covered": true
+      }
+    },
+    "known_packet_fraction_of_W": 0.9982022509682097,
+    "known_group_fraction": 0.9444444444444444,
+    "native_flows": {
+      "W": 219,
+      "I_300s_p0": 239,
+      "C_300s_p0": 219
+    },
+    "whole_flows_per_group_max": 4,
+    "max_group_duration_seconds": 6407.558607,
+    "label_coverage": {
+      "-1": {
+        "groups": 12,
+        "aligned_groups": 12,
+        "packets": 2353,
+        "wire_bytes": 1786713
+      },
+      "0": {
+        "groups": 201,
+        "aligned_groups": 201,
+        "packets": 773,
+        "wire_bytes": 88674
+      },
+      "1": {
+        "groups": 3,
+        "aligned_groups": 3,
+        "packets": 1305733,
+        "wire_bytes": 1799689394
+      }
+    },
+    "zero_tolerance_coverage": {
+      "-1": 12,
+      "0": 201,
+      "1": 3
+    },
+    "groups_changing_label_at_zero_tolerance": 0,
+    "raw_packet_denominator": 1309350,
+    "supported_packet_denominator": 1308859,
+    "known_aligned_packet_fraction_of_supported": 0.9982022509682097,
+    "known_aligned_packet_fraction_of_raw": 0.9978279298888761
+  },
+  "H5": {
+    "groups": 1146,
+    "aligned_groups": 1033,
+    "known_aligned_groups": 748,
+    "unknown_or_conflicting_groups": 398,
+    "extra_packets_outside_W": {
+      "W": 0,
+      "I_300s_p0": 0,
+      "C_300s_p0": 0
+    },
+    "controls": {
+      "C_300s_p0": {
+        "pass": true,
+        "matched_flows": 1052,
+        "error_counts": {},
+        "float_rtol": 1e-06,
+        "float_atol": 1e-09,
+        "scope": "fully attributed ordinary TCP/UDP native flows",
+        "unverifiable_native_flows_W": 113,
+        "unverifiable_native_flows_C": 113,
+        "all_native_flows_covered": false
+      }
+    },
+    "known_packet_fraction_of_W": 0.9941357049913463,
+    "known_group_fraction": 0.6527050610820244,
+    "native_flows": {
+      "W": 1165,
+      "I_300s_p0": 1348,
+      "C_300s_p0": 1165
+    },
+    "whole_flows_per_group_max": 10,
+    "max_group_duration_seconds": 17808.340995,
+    "label_coverage": {
+      "-1": {
+        "groups": 398,
+        "aligned_groups": 285,
+        "packets": 2321,
+        "wire_bytes": 397688
+      },
+      "0": {
+        "groups": 748,
+        "aligned_groups": 748,
+        "packets": 393464,
+        "wire_bytes": 374393815
+      }
+    },
+    "zero_tolerance_coverage": {
+      "-1": 398,
+      "0": 748
+    },
+    "groups_changing_label_at_zero_tolerance": 0,
+    "raw_packet_denominator": 398312,
+    "supported_packet_denominator": 395785,
+    "known_aligned_packet_fraction_of_supported": 0.9941357049913463,
+    "known_aligned_packet_fraction_of_raw": 0.9878286368474964
+  }
+}

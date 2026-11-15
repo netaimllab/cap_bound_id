@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the associated work when using these materials."
+type: software
+title: "Capture-boundary intrusion-detection audit: reproducibility materials"
+version: 1.0.0
+repository-code: "https://github.com/netaimllab/cap_bound_id"
+authors:
+  - family-names: "Kumari"
+    given-names: "N. Marline Joys"
+    email: "dt23cs010@nitmz.ac.in"
+    affiliation: "Department of Computer Science and Engineering, National Institute of Technology Mizoram"
+  - family-names: "Lalfakzuala"
+    email: "dt25cs002@nitmz.ac.in"
+    affiliation: "Department of Computer Science and Engineering, National Institute of Technology Mizoram"
+  - family-names: "Chhangte"
+    given-names: "Lalhruaizela"
+    email: "lalhruaizela.cse@nitmz.ac.in"
+    affiliation: "Department of Computer Science and Engineering, National Institute of Technology Mizoram"

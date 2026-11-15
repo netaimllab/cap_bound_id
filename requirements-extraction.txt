@@ -1,0 +1,4 @@
+-r requirements.txt
+nfstream==6.6.0
+dpkt==1.9.8
+pytest==8.3.5

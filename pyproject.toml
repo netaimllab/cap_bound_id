@@ -1,0 +1,9 @@
+[project]
+name = "capture-boundary-intrusion-detection"
+version = "1.0.0"
+description = "Reproducibility materials for a packet-preserving capture-boundary audit"
+requires-python = ">=3.12,<3.13"
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["integration: exercises the native offline exporter"]

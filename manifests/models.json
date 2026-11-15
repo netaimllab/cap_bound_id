@@ -1,0 +1,22 @@
+{
+  "lr-17": {
+    "threshold": 0.7639483745994096,
+    "calibration_benign_groups": 1446,
+    "training_pre_sample": 79827
+  },
+  "rf-17": {
+    "threshold": 0.742875346234654,
+    "calibration_benign_groups": 1446,
+    "training_pre_sample": 79827
+  },
+  "rf-29": {
+    "threshold": 0.7237117954043506,
+    "calibration_benign_groups": 1446,
+    "training_pre_sample": 79827
+  },
+  "rf-43": {
+    "threshold": 0.7161878310837319,
+    "calibration_benign_groups": 1446,
+    "training_pre_sample": 79827
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "protocol_version": 2,
+  "root": "..",
+  "scope": "targeted_complete_record_prefix_followup",
+  "output": "runs/targeted",
+  "manifest": "manifests/targeted-inputs.json",
+  "seed": 20261010,
+  "boundary_seconds": [
+    300
+  ],
+  "phases": [
+    0
+  ],
+  "max_shards": 2000,
+  "max_input_bytes": 3000000000,
+  "label_tolerance_ns": 1000,
+  "max_train_flows": 200000,
+  "fpr_target": 0.01,
+  "rf_trees": 200,
+  "rf_seeds": [
+    17,
+    29,
+    43
+  ],
+  "bootstrap_repetitions": 2000
+}
