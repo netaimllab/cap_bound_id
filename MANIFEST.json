@@ -288,8 +288,8 @@
     "sha256": "408f253cab3ca5b9ac454125a926cc025e123e0e2edfef8145ab7d9911acd169"
   },
   "src/captureids/cli.py": {
-    "bytes": 23070,
-    "sha256": "fb2b4427d422d999adeb78702799bfd564d135662095bb3fd8528e3c197cfa66"
+    "bytes": 23066,
+    "sha256": "48aa022e8bc6572e5a08dd7612888e53ffb7befe31a0b23a71557dd836d5699f"
   },
   "src/captureids/evaluate.py": {
     "bytes": 4426,

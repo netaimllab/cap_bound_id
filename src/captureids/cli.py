@@ -497,7 +497,7 @@ def main(argv=None):
             "verify-artifact",
         ],
     )
-    parser.add_argument("--config", default="configs/network/main.yaml")
+    parser.add_argument("--config", default="configs/original.json")
     parser.add_argument("--run-id", default="main-001")
     args = parser.parse_args(argv)
     cfg, root = config(args.config)
