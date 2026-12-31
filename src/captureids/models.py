@@ -107,9 +107,8 @@ def fit_model(frame, kind, seed=17, trees=200):
             warnings.simplefilter("always", ConvergenceWarning)
             model.fit(x, y)
         if not any(issubclass(w.category, ConvergenceWarning) for w in caught):
-            # Parallel forest reduction sums in worker-completion order. With a
-            # nextafter threshold, even an ulp can change an exact-tie decision.
-            # Keep parallel fitting, then persist deterministic tree-order inference.
+            # Fit trees in parallel, then score them in a fixed order. Changing the order
+            # of addition can change a decision at the threshold.
             if kind == "rf":
                 model.set_params(classifier__n_jobs=1)
             return model, {
@@ -154,9 +153,8 @@ def native_probabilities(model, frame):
             raise ValueError("Expected the study's binary class ordering")
         x = np.asarray(model.named_steps["features"].transform(features(frame)), dtype=np.float64)
         logits = np.full(len(x), float(classifier.intercept_[0]), dtype=np.float64)
-        # BLAS matrix/vector kernels may round identical rows differently. A
-        # fixed feature accumulation order avoids spurious nextafter-threshold
-        # crossings while retaining the fitted coefficients and calibration rule.
+        # Batch size can affect rounding in matrix multiplication. Add the fitted terms
+        # in a fixed order so a row gets the same score in every batch.
         for column, coefficient in enumerate(classifier.coef_[0]):
             logits += x[:, column] * coefficient
         return expit(logits)
@@ -173,7 +171,7 @@ def group_scores(model, frame, return_native=False):
 
 
 def calibrate(model, flows, groups, alpha=0.01):
-    # Calibration threshold uses only known benign WHOLE-file groups.
+    # Set the threshold using eligible benign groups from the whole capture.
     valid = groups.loc[groups.eligible_alignment & (groups.label == 0), "group_id"]
     scores = group_scores(model, flows).reindex(valid)
     if scores.isna().any():

@@ -58,7 +58,7 @@ def ip_datagram_hash(raw):
 class Observe(NFPlugin):
     def on_init(self, packet, flow):
         if not hasattr(self, "fp"):
-            # Each worker gets its own file. Single-meter configuration is mandatory.
+            # Use one meter so that only one worker writes to this file.
             self.fp = open(self.output, "wb")
             self.counter = 0
         flow.udps.observation_flow_id = self.counter
@@ -79,7 +79,7 @@ class Observe(NFPlugin):
         )
 
     def on_expire(self, flow):
-        self.fp.flush()  # cleanup is not guaranteed to run in all native worker exits.
+        self.fp.flush()  # A worker can exit before running its cleanup code.
 
     def cleanup(self):
         if hasattr(self, "fp"):

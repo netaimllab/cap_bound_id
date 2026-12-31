@@ -43,7 +43,7 @@ def test_native_padding_duplicates_and_continuity(tmp_path, version, protocol):
             raw = (
                 b"\x02\x00\x00\x00\x00\x01" * 2 + struct.pack("!H", ethertype) + ip_bytes + trailer
             )
-            # Exact duplicates exercise occurrence queues, not a one-packet hash map.
+            # Identical packets must be matched in order, one occurrence at a time.
             for _ in range(2):
                 fp.write(struct.pack("<IIII", seconds, 0, len(raw), len(raw)))
                 fp.write(raw)

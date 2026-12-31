@@ -126,7 +126,7 @@ def cases(out):
     import joblib
 
     f = pd.read_parquet(ROOT / "data/cases/native-feature-replay.parquet")
-    # This model is part of the hash-verified archive, not an external input.
+    # Load the supplied model only after verify_files() checks its hash.
     model = joblib.load(ROOT / "models/rf-17.joblib")
     probs = native_probabilities(model, f)
     assert np.array_equal(probs.view("uint64"), f.probability.to_numpy().view("uint64"))

@@ -164,7 +164,7 @@ def split(path, directory, seconds, phase, max_shards=1000, *, max_input_bytes=1
     finally:
         if out:
             out.close()
-    # Independent readback catches write/order/header errors, not merely matching calls.
+    # Read the output back to check packet bytes, order and headers.
     for shard in shards:
         target = directory / shard["file"]
         check = Reader(target, max_bytes=max_input_bytes)

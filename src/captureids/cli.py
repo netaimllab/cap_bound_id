@@ -77,7 +77,7 @@ def acquire(run):
             record = {"capture": row["capture"], "split": row["split"]}
             folder = relative_path(run.root, f"data/raw/{row['capture']}")
             for kind in ("pcap", "labels"):
-                if kind in row:  # explicit local fixture path, still confined to copied tree
+                if kind in row:  # Resolve the input path within the project directory.
                     target = relative_path(run.root, row[kind])
                 else:
                     url = row[f"{kind}_url"]
@@ -239,7 +239,7 @@ def extract(run):
                     ),
                 )
                 outputs.extend(p for p in destination.iterdir() if p.is_file())
-            # Native, noninstrumented whole-file timing and plugin neutrality check.
+            # Time the export without the plugin. Compare the two sets of records.
             plain = folder / "plain-W.parquet"
             timing = stream_to_parquet(str(relative_path(run.root, row["pcap"])), plain)
             instrumented = pd.read_parquet(folder / "arms" / "W" / "flows.parquet")
@@ -402,7 +402,7 @@ def evaluate(run):
         for name, spec in models.items():
             model = joblib.load(
                 run.path / f"{name}.joblib"
-            )  # only own hashed artifacts, never untrusted input
+            )  # Load only trusted models from this run.
             decisions, inference_timings = [], {}
             for row in tests:
                 folder = run.path / row["capture"] / "aligned"

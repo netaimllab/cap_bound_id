@@ -1,14 +1,21 @@
-# Validation
+# Validation with the saved observations
 
-The archived observations were reconstructed in a relocated directory using Python 3.12 and the pinned dependencies.
+Run the commands in the [README](README.md) and compare `results/verification.json` with the counts below.
 
-- Nine complete group manifests and packet-ordinal mappings were checked, including excluded groups and class-specific packet-retention denominators.
-- All 160 model/condition/capture comparisons matched the saved aggregate outcomes.
-- The original primary comparison contained 43 changed decisions among 609,601 eligible test groups.
-- All 48 primary changed groups passed 144 packet-set comparisons across whole, independent and continuous processing. Scores for their 520 native feature rows reproduced bitwise using the archived RF model.
-- The primary capture/tuple bootstrap interval was recomputed with 2,000 replicates and matched the saved interval. The remaining intervals are supplied with code for optional recomputation.
-- All 23 included regression tests passed. Tests exercise membership alignment, packet padding and attribution, input-size enforcement, and fixed-order logistic scoring.
-- The portable raw-data workflow completed acquisition registration, audit, lossless splitting, extraction, alignment, freezing and fixed-model evaluation on synthetic traffic. Synthetic results are not research evidence. The nine real captures were not re-extracted during archive preparation.
-- Both empirical figure generators were exercised with the archived observations.
+| Check | Expected result |
+|---|---:|
+| Capture manifests and packet mappings | 9 captures |
+| Comparisons by model, condition and test capture | 160 |
+| Eligible test groups in the original study | 609,601 |
+| Changed decisions in the original primary comparison | 43 |
+| Groups spanning a five-minute boundary in that comparison | 10,417 |
+| Changed decisions outside those groups | 0 |
+| Changed groups checked across both studies | 48 |
+| Packet membership checks across W, I and C | 144 |
+| Native feature rows with bitwise matching random forest scores | 520 |
 
-NFStream can emit a Python multiprocessing warning about fork in a multithreaded process. The checked offline tests completed successfully. This archive does not establish equivalence of parallel production deployments.
+The 48 groups include 43 from the original comparison and five from the targeted follow-up. Each group has three packet membership checks. The two studies have separate denominators.
+
+The default analysis checks the counts without recomputing bootstrap intervals. With `--bootstrap primary`, the script checks the primary intervals against the saved results using 2,000 samples. Use `--bootstrap all` for all 24 independent-processing comparisons.
+
+The 23 regression tests cover packet attribution, alignment, input size limits and logistic regression scoring. A separate end-to-end check used synthetic traffic. The saved-data checks do not repeat the extraction of the seven original captures and two targeted prefixes.

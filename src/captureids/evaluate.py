@@ -48,8 +48,7 @@ def bootstrap(frame, arm, repetitions=2000, seed=20261010, capture_ids=None):
     results = {k: [] for k in metrics}
     if not captures:
         raise ValueError("No eligible test groups")
-    # Aggregate sufficient counts once. Rebuilding millions of pandas rows in
-    # every bootstrap replicate would make the full study needlessly expensive.
+    # Count outcomes once per tuple so each bootstrap sample can reuse them.
     clusters = []
     for capture in captures:
         y, w, a = capture.label.to_numpy(), capture.W.to_numpy(bool), capture[arm].to_numpy(bool)
@@ -78,8 +77,7 @@ def bootstrap(frame, arm, repetitions=2000, seed=20261010, capture_ids=None):
                 else np.zeros(9, dtype=np.int64)
             )
             p, n, wtp, atp, wfp, afp, misses, newfp, flips = counts
-            # Each sampled capture occurrence contributes separately, including
-            # repeated draws of the same source capture and tuple cluster.
+            # Count every draw, even if the same capture or tuple was sampled before.
             sampled.append(
                 [
                     (atp - wtp) / p if p else np.nan,

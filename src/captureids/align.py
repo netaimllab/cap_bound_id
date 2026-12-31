@@ -33,7 +33,7 @@ def flow_packets(membership):
     if not len(order):
         return
     breaks = np.flatnonzero(np.diff(membership[order])) + 1
-    # Do not materialize a Python list of millions of tiny ndarray views.
+    # Yield one flow at a time to keep memory use low.
     start = 0
     for stop in breaks:
         positions = order[start:stop]
@@ -147,9 +147,8 @@ def control_compare(whole_path, continuous_path):
         for column in wf.schema_arrow.names:
             if column in ("id", "native_id"):
                 continue
-            # Match by native ID, never by exporter row order. Load only this
-            # feature: two full frames plus their paired copies do not fit well
-            # alongside the packet ledger without allocating dense edge matrices.
+            # Match flows by native ID because export order can differ. Read one feature
+            # at a time to limit memory use.
             a = wf.read(columns=[column]).to_pandas()[column].to_numpy()[left]
             b = cf.read(columns=[column]).to_pandas()[column].to_numpy()[right]
             if np.issubdtype(a.dtype, np.floating):
@@ -305,7 +304,7 @@ def align_capture(ledger_path, arms, destination):
                     "group_id", pa.array(mapping[ids])
                 )
                 writer.write_table(table)
-    # Drop packet-level working data before the pairwise continuity checks.
+    # Free the packet data before comparing whole and continuous flows.
     del mapping, memberships, node_group, packet_group
     controls = {
         name: control_compare(arms["W"], path)

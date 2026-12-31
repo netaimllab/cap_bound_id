@@ -72,10 +72,8 @@ def build_labels(path, db):
         for line in fp:
             if line.startswith("#fields\t"):
                 header = fields(line[len("#fields\t") :])
-                # The official capture 34 release uses ``det_label`` for the
-                # final descriptive field. Its binary label remains column 21.
-                # Accept only this observed alias and preserve strict ordering
-                # of all semantic fields; never infer labels from that detail.
+                # Capture 34 calls its final detail field det_label. Accept this alias
+                # only in that position. Read the binary label at index 21.
                 if header[:-1] != FIELDS[:-1] or header[-1] not in ("detailed-label", "det_label"):
                     raise ValueError("Zeek header differs from the supported release schema")
                 counts[f"verified_header_{header[-1]}"] += 1
@@ -117,9 +115,8 @@ def build_labels(path, db):
                     raise ValueError("Mixed IP versions")
                 key = connection_key(r[2], r[3], r[4], r[5], 6 if r[6] == "tcp" else 17, version)
                 expected_src, expected_sport = (r[2], int(r[3])) if orig == 1 else (r[4], int(r[5]))
-                # The official honeypot release uses lowercase 'benign', while
-                # malware-scenario logs use title case. Normalize the label field,
-                # never infer the class from the capture name or detailed label.
+                # The logs use both 'benign' and 'Benign'. Determine the class from the
+                # label alone, regardless of letter case.
                 label = {"benign": 0, "malicious": 1}.get(r[21].strip().casefold(), -1)
                 counts[f"normalized_label_{label}"] += 1
                 counts["missing_duration_singleton_rows"] += singleton and orig + resp == 1
@@ -177,8 +174,8 @@ class LabelIndex:
         return rows, starts, prefix
 
     def match(self, key, time_ns, src, sport, tolerance_ns):
-        # No defensible interval exists for these records. Quarantine the tuple
-        # rather than silently letting an overlapping known record override it.
+        # Without a valid time interval, a known record could hide a conflicting match.
+        # Exclude this tuple from labeling.
         if self.unresolved(key):
             return -1, [], [], "unresolved_duration_tuple"
         rows, starts, prefix = self.intervals(key)

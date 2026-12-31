@@ -44,8 +44,8 @@ def test_large_header_accepts_explicit_limit_but_keeps_default_guard(tmp_path):
     with sparse.open("wb") as fp:
         fp.write(source.read_bytes()[:24])
         fp.truncate(1_000_000_001)
-    # Header-only construction tests the byte guard without parsing the sparse
-    # payload or allocating a gigabyte. This is not a valid traffic fixture.
+    # Use a sparse file to check the size limit without allocating a gigabyte. Only the
+    # header needs to be valid.
     with pytest.raises(ValueError, match="size cap"):
         Reader(sparse)
     assert Reader(sparse, max_bytes=3_000_000_000).header == Reader(source).header
